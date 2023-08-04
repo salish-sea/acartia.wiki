@@ -27,6 +27,6 @@ Start times for each speaker and section of the panel discussion
 
 [00:41:34](https://m.youtube.com/watch?v=7JkY_O7f_O8&t=2494s) Virgil Zetterlind, [Conserve.io](https://www.youtube.com/redirect?event=comments&redir_token=QUFFLUhqazk3dWpVYjhBN1FxdVE3Nm4yRF9lU3NpV04yUXxBQ3Jtc0tsa1ZBRDJIX3pvMDFXNDJRQUNJY01iOVQ0X05MbGR0dlJMQ1VzbEg5TlpXWEtBUWZnVTJyVWFjNlpwWUxac0VEdEFsbmwzR2RJajlXN3ozaDZGblllS3QzRWdjV0hZQmVUcHIwVXd4TUFYWVpodm5HQQ&q=http%3A%2F%2Fconserve.io%2F&stzid=UgznOxvRMpv6g0l5RMB4AaABAg) -- “Whale Alert: Empowering the Public to Help Whales Through Awareness, Compliance, and Sightings”
 
-[00:51:46](https://m.youtube.com/watch?v=7JkY_O7f_O8&t=3106s) Scott Veirs for Nick Byrne, Peter Ince, and Ali Alaydrus, TypeHuman -- “Acartia.io: a distributed data cooperative for sharing animal location data across the Salish Sea, from orcas to zooplankton”
+[00:51:46](https://m.youtube.com/watch?v=7JkY_O7f_O8&t=3106s) Scott Veirs for Nick Byrne, Peter Ince, and Ali Alaydrus, TypeHuman -- “Acartia.io: a distributed data cooperative for sharing animal location data across the Salish Sea, from orcas to zooplankton” ([Slides.com deck](https://slides.com/scottveirs/code-655178) | [PDF deck](https://drive.google.com/file/d/104vXtiNr_W1zYwi2AP-GKbAgkf9fQm-u/view?usp=drive_link))
 
 [01:05:15](https://m.youtube.com/watch?v=7JkY_O7f_O8&t=3915s) Discussion for ~25 minutes
