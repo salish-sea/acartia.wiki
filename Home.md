@@ -13,6 +13,8 @@ Quarterly steps forward... relative to our phased development plan in the [Acart
 * Summer 2022: Orca Network and Beam Reach beta-test Cascadia web app and Whale/Ocean Alert mobile apps as input devices
 * Spring 2022: [Community Science & the Acartia data cooperative: session at the 2022 Salish Sea Ecosystem Conference](https://youtu.be/7JkY_O7f_O8?t=10) (YouTube video) Chaired by Dr. Val Veirs of [Beam Reach](https://beamreach.blue) and Professor Emeritus of Physics and Environmental Science at Colorado College.
 
+## Video overview
+
 <a href="http://www.youtube.com/watch?feature=player_embedded&v=7JkY_O7f_O8&t=10" target="_blank">
  <img src="http://img.youtube.com/vi/7JkY_O7f_O8/mqdefault.jpg" alt="Watch the video" width="240" height="180" border="10" />
 </a>
