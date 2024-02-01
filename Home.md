@@ -5,7 +5,8 @@ Acartia is a decentralised and communitarian project aimed at pooling community 
 # Recent progress 
 Quarterly steps forward... relative to our phased development plan in the [Acartia README](https://github.com/salish-sea/acartia/blob/main/README.md):
 
-* Winter 2023: Acartia data scheme revisions and database clean-up; syncing updates made in Cascadia web app with extant Acartia records. UX/design team reports on heuristic study...
+* Spring 2024: Increased collaboration with UX/design team; proposal of student project via Swinburne University; Acartia data scheme revisions and database clean-up; syncing updates made in Cascadia web app with extant Acartia records.
+* Winter 2023: Testing of existing integrations (WRAS, ERMA, orca-salmon dashboard, Whale Alert notifications); export and sharing of high-light "tracks" for key species (SRKW transits of Puget Sound, Bigg's, humpback, and grays); UX/design team forms and reports on initial heuristic study.
 * Fall 2023: Data filtering via [WhaleAware](https://whaleaware.org/) via a [Salish Sea view in the map UI](https://geo.pointblue.org/whale-map/index.php?nms=sal); Orca Network funded by [Quiet Sound project](https://quietsound.org/active-projects) to provide real time sightings to WRAS via Acartia.io for second phase; attribution by WRAS for end-users and web site visitors. 
 * Summer 2023: Integration with the Whale Report Alert System (WRAS)
 * Spring 2023: Customization of [Whale Alert mobile app](https://www.whalealert.org/) for prevention of strike by recreational boaters within the Salish Sea, and reduction of underwater noise pollution from boats near whales (funded by the Northwest Fund for the Environment)
