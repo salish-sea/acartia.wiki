@@ -1,6 +1,6 @@
 Welcome to the [Acartia.io](https://acartia.io/) data cooperative wiki!
 
-Acartia is a decentralised and communitarian project aimed at pooling community science data to catalyze (killer) whale conservation first and ecosystem monitoring second. We welcome your help designing and developing this open source code that demonstrates the ecological, scientific, and societal advantages of web3 technologies.
+Acartia is a decentralized data cooperative designed to share community science observations of marine animal locations, including in real time. Its goals are to catalyze (killer) whale conservation first and ecosystem monitoring second. We welcome your help designing and developing this open source code that demonstrates the ecological, scientific, and societal advantages of web3 technologies.
 
 # Recent progress 
 Quarterly steps forward... relative to our phased development plan in the [Acartia README](https://github.com/salish-sea/acartia/blob/main/README.md):
