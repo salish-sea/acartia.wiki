@@ -5,7 +5,8 @@ Acartia is a decentralized data cooperative designed to share community science 
 # Recent progress 
 Quarterly steps forward... relative to our phased development plan in the [Acartia README](https://github.com/salish-sea/acartia/blob/main/README.md):
 
-* Next: v2 UI from Swinburne and UX/design teams (by November); Acartia data scheme revisions and database clean-up; syncing updates made in Cascadia web app with extant Acartia records; curation of records, including merging duplicates & deletion.
+* Next: staging environment; Continuous Integration within acartia repo (fork of TypeHuman/SSEMMI); Acartia data scheme revisions and database clean-up; syncing updates made in Cascadia web app with extant Acartia records; curation of records, including merging duplicates & deletion.
+* Fall 2024: 2 UI from Swinburne and UX/design teams (presented in November)
 * Summer 2024: Major front end improvements in progress by Swinburne dev team (Robert, Tom, Hayden, Daniel, Yeojin, & Tharin) guided by UX/design team (Eurie, Qianyu, Dhruv)
 * Spring 2024: Increased collaboration with UX/design team (Megan, Jill); proposal & initiation of 6-student project via Swinburne University.
 * Winter 2023: Testing of existing integrations (WRAS, ERMA, orca-salmon dashboard, Whale Alert notifications); export and sharing of high-light "tracks" for key species (SRKW transits of Puget Sound, Bigg's, humpback, and grays); UX/design team forms and reports on initial heuristic study.
