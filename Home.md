@@ -6,7 +6,7 @@ Acartia is a decentralized data cooperative designed to share community science 
 Quarterly steps forward... relative to our phased development plan in the [Acartia README](https://github.com/salish-sea/acartia/blob/main/README.md):
 
 * Next: Continuous Integration within acartia repo (fork of TypeHuman/SSEMMI); Acartia data scheme revisions and database clean-up; syncing updates made in Cascadia web app with extant Acartia records; curation of records, including merging duplicates & deletion; derivation of a more granular trust model.
-* Spring 2025: initiation of new Swinburne student team project (3 sprints by November)...
+* Spring 2025: initiation of new Swinburne student team project (3 sprints by November)... and UC Irvine UX team (Eurie, Elise, Matea)
 * Winter 2025: integration with iNaturalist community data via the salishsea.io prototype (lead dev = Peter Abrahamsen)
 * Fall 2024: v2 UI from Swinburne and UX/design teams (presented in November) deployed in a new staging environment.
 * Summer 2024: Major front end improvements in progress by Swinburne dev team (Robert, Tom, Hayden, Daniel, Yeojin, & Tharin) guided by UX/design team (Eurie, Qianyu, Dhruv)
